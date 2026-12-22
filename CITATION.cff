@@ -1,0 +1,37 @@
+
+cff-version: 1.2.0
+
+message: "If you use this research, please cite it using the following metadata."
+
+title: "Movement Recognition When a Wearable Sensor Drops Out"
+
+type: software
+
+authors:
+  - given-names: Anudeep
+    family-names: Kadiyala
+    affiliation: "University of Europe for Applied Sciences"
+
+  - given-names: Gayan
+    family-names: Siddarama
+    affiliation: "University of Europe for Applied Sciences"
+
+version: 1.0.0
+
+abstract: >
+  A controlled human activity recognition experiment
+  comparing ordinary 1D CNN training and sensor-dropout
+  training under simulated wearable sensor failure
+  using the MHEALTH dataset.
+
+keywords:
+  - Human Activity Recognition
+  - Sensor Dropout
+  - Deep Learning
+  - 1D CNN
+  - Robotics
+  - Pattern Recognition
+  - Transfer Learning
+  - Wearable Sensors
+  - Sensor Ablation
+  - Fault Tolerance
