@@ -1,0 +1,793 @@
+Model,Condition,Actual_activity,Predicted_activity,Clean_confusion_percent,Masked_confusion_percent,Increase_pp
+Ordinary CNN,no_wrist,Lying,Sitting,0.0,0.6060606060606061,0.6060606060606061
+Ordinary CNN,no_wrist,Lying,Standing,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Lying,Walking,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Lying,Running,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Lying,Cycling,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Lying,Nordic Walking,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Lying,Ascending Stairs,0.40404040404040403,0.40404040404040403,0.0
+Ordinary CNN,no_wrist,Lying,Descending Stairs,1.8181818181818181,1.6161616161616161,-0.20202020202020193
+Ordinary CNN,no_wrist,Lying,Vacuum Cleaning,0.20202020202020202,0.40404040404040403,0.20202020202020202
+Ordinary CNN,no_wrist,Lying,Ironing,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Lying,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Sitting,Lying,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Sitting,Standing,9.30232558139535,29.651162790697676,20.348837209302328
+Ordinary CNN,no_wrist,Sitting,Walking,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Sitting,Running,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Sitting,Cycling,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Sitting,Nordic Walking,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Sitting,Ascending Stairs,0.29069767441860467,39.24418604651162,38.95348837209302
+Ordinary CNN,no_wrist,Sitting,Descending Stairs,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Sitting,Vacuum Cleaning,2.9069767441860463,1.1627906976744187,-1.744186046511628
+Ordinary CNN,no_wrist,Sitting,Ironing,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Sitting,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Standing,Lying,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Standing,Sitting,4.365079365079365,0.0,-4.365079365079365
+Ordinary CNN,no_wrist,Standing,Walking,1.7857142857142856,24.404761904761905,22.61904761904762
+Ordinary CNN,no_wrist,Standing,Running,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Standing,Cycling,0.5952380952380952,0.0,-0.5952380952380952
+Ordinary CNN,no_wrist,Standing,Nordic Walking,0.0,0.5952380952380952,0.5952380952380952
+Ordinary CNN,no_wrist,Standing,Ascending Stairs,0.1984126984126984,1.3888888888888888,1.1904761904761905
+Ordinary CNN,no_wrist,Standing,Descending Stairs,1.5873015873015872,1.5873015873015872,0.0
+Ordinary CNN,no_wrist,Standing,Vacuum Cleaning,6.349206349206349,15.674603174603174,9.325396825396826
+Ordinary CNN,no_wrist,Standing,Ironing,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Standing,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Walking,Lying,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Walking,Sitting,1.550387596899225,2.7906976744186047,1.2403100775193798
+Ordinary CNN,no_wrist,Walking,Standing,0.6201550387596899,0.0,-0.6201550387596899
+Ordinary CNN,no_wrist,Walking,Running,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Walking,Cycling,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Walking,Nordic Walking,0.0,8.217054263565892,8.217054263565892
+Ordinary CNN,no_wrist,Walking,Ascending Stairs,0.9302325581395349,0.15503875968992248,-0.7751937984496124
+Ordinary CNN,no_wrist,Walking,Descending Stairs,46.51162790697674,48.992248062015506,2.4806201550387597
+Ordinary CNN,no_wrist,Walking,Vacuum Cleaning,0.31007751937984496,0.31007751937984496,0.0
+Ordinary CNN,no_wrist,Walking,Ironing,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Walking,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Running,Lying,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Running,Sitting,3.5175879396984926,3.5175879396984926,0.0
+Ordinary CNN,no_wrist,Running,Standing,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Running,Walking,6.532663316582915,6.532663316582915,0.0
+Ordinary CNN,no_wrist,Running,Cycling,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Running,Nordic Walking,0.5025125628140703,0.0,-0.5025125628140703
+Ordinary CNN,no_wrist,Running,Ascending Stairs,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Running,Descending Stairs,75.87939698492463,89.9497487437186,14.070351758793976
+Ordinary CNN,no_wrist,Running,Vacuum Cleaning,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Running,Ironing,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Running,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Cycling,Lying,0.0,0.20920502092050208,0.20920502092050208
+Ordinary CNN,no_wrist,Cycling,Sitting,7.322175732217573,8.368200836820083,1.0460251046025104
+Ordinary CNN,no_wrist,Cycling,Standing,0.0,0.20920502092050208,0.20920502092050208
+Ordinary CNN,no_wrist,Cycling,Walking,1.6736401673640167,6.485355648535565,4.811715481171548
+Ordinary CNN,no_wrist,Cycling,Running,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Cycling,Nordic Walking,0.0,32.63598326359833,32.63598326359833
+Ordinary CNN,no_wrist,Cycling,Ascending Stairs,0.0,4.393305439330543,4.393305439330543
+Ordinary CNN,no_wrist,Cycling,Descending Stairs,1.2552301255230125,11.715481171548117,10.460251046025103
+Ordinary CNN,no_wrist,Cycling,Vacuum Cleaning,15.062761506276152,29.707112970711297,14.644351464435147
+Ordinary CNN,no_wrist,Cycling,Ironing,0.41841004184100417,0.0,-0.41841004184100417
+Ordinary CNN,no_wrist,Cycling,Rope Jumping,0.0,0.6276150627615062,0.6276150627615062
+Ordinary CNN,no_wrist,Nordic Walking,Lying,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Nordic Walking,Sitting,1.3961605584642234,1.2216404886561953,-0.17452006980802798
+Ordinary CNN,no_wrist,Nordic Walking,Standing,0.6980802792321117,0.8726003490401396,0.1745200698080279
+Ordinary CNN,no_wrist,Nordic Walking,Walking,0.0,14.485165794066319,14.485165794066319
+Ordinary CNN,no_wrist,Nordic Walking,Running,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Nordic Walking,Cycling,0.17452006980802792,0.0,-0.17452006980802792
+Ordinary CNN,no_wrist,Nordic Walking,Ascending Stairs,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Nordic Walking,Descending Stairs,47.64397905759162,53.054101221640494,5.41012216404887
+Ordinary CNN,no_wrist,Nordic Walking,Vacuum Cleaning,0.5235602094240838,0.0,-0.5235602094240838
+Ordinary CNN,no_wrist,Nordic Walking,Ironing,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Nordic Walking,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Ascending Stairs,Lying,1.7361111111111112,0.3472222222222222,-1.388888888888889
+Ordinary CNN,no_wrist,Ascending Stairs,Sitting,0.3472222222222222,6.597222222222222,6.25
+Ordinary CNN,no_wrist,Ascending Stairs,Standing,3.4722222222222223,3.4722222222222223,0.0
+Ordinary CNN,no_wrist,Ascending Stairs,Walking,0.6944444444444444,2.430555555555556,1.7361111111111112
+Ordinary CNN,no_wrist,Ascending Stairs,Running,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Ascending Stairs,Cycling,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Ascending Stairs,Nordic Walking,0.0,4.513888888888888,4.513888888888888
+Ordinary CNN,no_wrist,Ascending Stairs,Descending Stairs,13.194444444444445,21.52777777777778,8.333333333333334
+Ordinary CNN,no_wrist,Ascending Stairs,Vacuum Cleaning,7.986111111111111,5.208333333333334,-2.777777777777777
+Ordinary CNN,no_wrist,Ascending Stairs,Ironing,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Ascending Stairs,Rope Jumping,0.0,0.6944444444444444,0.6944444444444444
+Ordinary CNN,no_wrist,Descending Stairs,Lying,0.4830917874396135,0.4830917874396135,0.0
+Ordinary CNN,no_wrist,Descending Stairs,Sitting,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Descending Stairs,Standing,4.830917874396135,5.797101449275362,0.9661835748792271
+Ordinary CNN,no_wrist,Descending Stairs,Walking,10.628019323671497,0.0,-10.628019323671497
+Ordinary CNN,no_wrist,Descending Stairs,Running,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Descending Stairs,Cycling,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Descending Stairs,Nordic Walking,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Descending Stairs,Ascending Stairs,4.3478260869565215,4.830917874396135,0.48309178743961356
+Ordinary CNN,no_wrist,Descending Stairs,Vacuum Cleaning,2.898550724637681,0.0,-2.898550724637681
+Ordinary CNN,no_wrist,Descending Stairs,Ironing,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Descending Stairs,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Vacuum Cleaning,Lying,1.7582417582417582,1.5384615384615385,-0.2197802197802197
+Ordinary CNN,no_wrist,Vacuum Cleaning,Sitting,9.010989010989011,12.747252747252746,3.7362637362637354
+Ordinary CNN,no_wrist,Vacuum Cleaning,Standing,3.296703296703297,2.197802197802198,-1.0989010989010988
+Ordinary CNN,no_wrist,Vacuum Cleaning,Walking,0.43956043956043955,0.21978021978021978,-0.21978021978021978
+Ordinary CNN,no_wrist,Vacuum Cleaning,Running,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Vacuum Cleaning,Cycling,16.7032967032967,2.6373626373626373,-14.065934065934066
+Ordinary CNN,no_wrist,Vacuum Cleaning,Nordic Walking,0.21978021978021978,3.5164835164835164,3.296703296703297
+Ordinary CNN,no_wrist,Vacuum Cleaning,Ascending Stairs,2.857142857142857,0.0,-2.857142857142857
+Ordinary CNN,no_wrist,Vacuum Cleaning,Descending Stairs,1.3186813186813187,3.076923076923077,1.7582417582417582
+Ordinary CNN,no_wrist,Vacuum Cleaning,Ironing,3.9560439560439558,0.43956043956043955,-3.5164835164835164
+Ordinary CNN,no_wrist,Vacuum Cleaning,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Ironing,Lying,0.32573289902280134,0.0,-0.32573289902280134
+Ordinary CNN,no_wrist,Ironing,Sitting,0.4885993485342019,2.9315960912052117,2.44299674267101
+Ordinary CNN,no_wrist,Ironing,Standing,1.4657980456026058,29.80456026058632,28.338762214983714
+Ordinary CNN,no_wrist,Ironing,Walking,0.16286644951140067,0.6514657980456027,0.488599348534202
+Ordinary CNN,no_wrist,Ironing,Running,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Ironing,Cycling,4.723127035830619,0.32573289902280134,-4.397394136807818
+Ordinary CNN,no_wrist,Ironing,Nordic Walking,0.0,0.32573289902280134,0.32573289902280134
+Ordinary CNN,no_wrist,Ironing,Ascending Stairs,0.0,0.4885993485342019,0.4885993485342019
+Ordinary CNN,no_wrist,Ironing,Descending Stairs,0.32573289902280134,30.130293159609124,29.80456026058632
+Ordinary CNN,no_wrist,Ironing,Vacuum Cleaning,42.01954397394137,16.938110749185668,-25.0814332247557
+Ordinary CNN,no_wrist,Ironing,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Rope Jumping,Lying,1.2195121951219512,0.0,-1.2195121951219512
+Ordinary CNN,no_wrist,Rope Jumping,Sitting,9.75609756097561,9.75609756097561,0.0
+Ordinary CNN,no_wrist,Rope Jumping,Standing,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Rope Jumping,Walking,0.0,7.317073170731707,7.317073170731707
+Ordinary CNN,no_wrist,Rope Jumping,Running,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Rope Jumping,Cycling,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Rope Jumping,Nordic Walking,0.0,0.0,0.0
+Ordinary CNN,no_wrist,Rope Jumping,Ascending Stairs,1.2195121951219512,0.0,-1.2195121951219512
+Ordinary CNN,no_wrist,Rope Jumping,Descending Stairs,70.73170731707317,53.65853658536586,-17.07317073170731
+Ordinary CNN,no_wrist,Rope Jumping,Vacuum Cleaning,7.317073170731707,0.0,-7.317073170731707
+Ordinary CNN,no_wrist,Rope Jumping,Ironing,0.0,0.0,0.0
+Ordinary CNN,no_chest,Lying,Sitting,0.0,0.0,0.0
+Ordinary CNN,no_chest,Lying,Standing,0.0,0.0,0.0
+Ordinary CNN,no_chest,Lying,Walking,0.0,0.0,0.0
+Ordinary CNN,no_chest,Lying,Running,0.0,0.0,0.0
+Ordinary CNN,no_chest,Lying,Cycling,0.0,44.84848484848485,44.84848484848485
+Ordinary CNN,no_chest,Lying,Nordic Walking,0.0,0.0,0.0
+Ordinary CNN,no_chest,Lying,Ascending Stairs,0.40404040404040403,0.20202020202020202,-0.20202020202020202
+Ordinary CNN,no_chest,Lying,Descending Stairs,1.8181818181818181,50.505050505050505,48.68686868686869
+Ordinary CNN,no_chest,Lying,Vacuum Cleaning,0.20202020202020202,0.40404040404040403,0.20202020202020202
+Ordinary CNN,no_chest,Lying,Ironing,0.0,1.0101010101010102,1.0101010101010102
+Ordinary CNN,no_chest,Lying,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_chest,Sitting,Lying,0.0,0.0,0.0
+Ordinary CNN,no_chest,Sitting,Standing,9.30232558139535,3.1976744186046515,-6.104651162790697
+Ordinary CNN,no_chest,Sitting,Walking,0.0,0.0,0.0
+Ordinary CNN,no_chest,Sitting,Running,0.0,0.0,0.0
+Ordinary CNN,no_chest,Sitting,Cycling,0.0,0.0,0.0
+Ordinary CNN,no_chest,Sitting,Nordic Walking,0.0,0.0,0.0
+Ordinary CNN,no_chest,Sitting,Ascending Stairs,0.29069767441860467,0.0,-0.29069767441860467
+Ordinary CNN,no_chest,Sitting,Descending Stairs,0.0,0.0,0.0
+Ordinary CNN,no_chest,Sitting,Vacuum Cleaning,2.9069767441860463,38.662790697674424,35.75581395348838
+Ordinary CNN,no_chest,Sitting,Ironing,0.0,0.0,0.0
+Ordinary CNN,no_chest,Sitting,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_chest,Standing,Lying,0.0,0.0,0.0
+Ordinary CNN,no_chest,Standing,Sitting,4.365079365079365,2.380952380952381,-1.984126984126984
+Ordinary CNN,no_chest,Standing,Walking,1.7857142857142856,14.285714285714285,12.5
+Ordinary CNN,no_chest,Standing,Running,0.0,0.0,0.0
+Ordinary CNN,no_chest,Standing,Cycling,0.5952380952380952,18.452380952380953,17.857142857142858
+Ordinary CNN,no_chest,Standing,Nordic Walking,0.0,0.7936507936507936,0.7936507936507936
+Ordinary CNN,no_chest,Standing,Ascending Stairs,0.1984126984126984,8.333333333333332,8.134920634920634
+Ordinary CNN,no_chest,Standing,Descending Stairs,1.5873015873015872,0.3968253968253968,-1.1904761904761905
+Ordinary CNN,no_chest,Standing,Vacuum Cleaning,6.349206349206349,21.23015873015873,14.880952380952381
+Ordinary CNN,no_chest,Standing,Ironing,0.0,0.0,0.0
+Ordinary CNN,no_chest,Standing,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_chest,Walking,Lying,0.0,0.0,0.0
+Ordinary CNN,no_chest,Walking,Sitting,1.550387596899225,0.6201550387596899,-0.9302325581395349
+Ordinary CNN,no_chest,Walking,Standing,0.6201550387596899,0.6201550387596899,0.0
+Ordinary CNN,no_chest,Walking,Running,0.0,0.0,0.0
+Ordinary CNN,no_chest,Walking,Cycling,0.0,0.0,0.0
+Ordinary CNN,no_chest,Walking,Nordic Walking,0.0,0.15503875968992248,0.15503875968992248
+Ordinary CNN,no_chest,Walking,Ascending Stairs,0.9302325581395349,0.9302325581395349,0.0
+Ordinary CNN,no_chest,Walking,Descending Stairs,46.51162790697674,27.286821705426355,-19.224806201550386
+Ordinary CNN,no_chest,Walking,Vacuum Cleaning,0.31007751937984496,0.46511627906976744,0.15503875968992248
+Ordinary CNN,no_chest,Walking,Ironing,0.0,0.0,0.0
+Ordinary CNN,no_chest,Walking,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_chest,Running,Lying,0.0,0.0,0.0
+Ordinary CNN,no_chest,Running,Sitting,3.5175879396984926,3.015075376884422,-0.5025125628140704
+Ordinary CNN,no_chest,Running,Standing,0.0,0.5025125628140703,0.5025125628140703
+Ordinary CNN,no_chest,Running,Walking,6.532663316582915,6.030150753768844,-0.5025125628140712
+Ordinary CNN,no_chest,Running,Cycling,0.0,0.0,0.0
+Ordinary CNN,no_chest,Running,Nordic Walking,0.5025125628140703,1.507537688442211,1.0050251256281406
+Ordinary CNN,no_chest,Running,Ascending Stairs,0.0,0.0,0.0
+Ordinary CNN,no_chest,Running,Descending Stairs,75.87939698492463,76.38190954773869,0.5025125628140725
+Ordinary CNN,no_chest,Running,Vacuum Cleaning,0.0,0.0,0.0
+Ordinary CNN,no_chest,Running,Ironing,0.0,0.0,0.0
+Ordinary CNN,no_chest,Running,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_chest,Cycling,Lying,0.0,0.0,0.0
+Ordinary CNN,no_chest,Cycling,Sitting,7.322175732217573,0.20920502092050208,-7.11297071129707
+Ordinary CNN,no_chest,Cycling,Standing,0.0,1.0460251046025104,1.0460251046025104
+Ordinary CNN,no_chest,Cycling,Walking,1.6736401673640167,13.598326359832635,11.924686192468618
+Ordinary CNN,no_chest,Cycling,Running,0.0,0.0,0.0
+Ordinary CNN,no_chest,Cycling,Nordic Walking,0.0,0.0,0.0
+Ordinary CNN,no_chest,Cycling,Ascending Stairs,0.0,0.0,0.0
+Ordinary CNN,no_chest,Cycling,Descending Stairs,1.2552301255230125,19.03765690376569,17.782426778242677
+Ordinary CNN,no_chest,Cycling,Vacuum Cleaning,15.062761506276152,8.786610878661087,-6.276150627615064
+Ordinary CNN,no_chest,Cycling,Ironing,0.41841004184100417,6.485355648535565,6.066945606694561
+Ordinary CNN,no_chest,Cycling,Rope Jumping,0.0,0.20920502092050208,0.20920502092050208
+Ordinary CNN,no_chest,Nordic Walking,Lying,0.0,0.0,0.0
+Ordinary CNN,no_chest,Nordic Walking,Sitting,1.3961605584642234,1.2216404886561953,-0.17452006980802798
+Ordinary CNN,no_chest,Nordic Walking,Standing,0.6980802792321117,0.0,-0.6980802792321117
+Ordinary CNN,no_chest,Nordic Walking,Walking,0.0,0.0,0.0
+Ordinary CNN,no_chest,Nordic Walking,Running,0.0,0.0,0.0
+Ordinary CNN,no_chest,Nordic Walking,Cycling,0.17452006980802792,0.0,-0.17452006980802792
+Ordinary CNN,no_chest,Nordic Walking,Ascending Stairs,0.0,0.0,0.0
+Ordinary CNN,no_chest,Nordic Walking,Descending Stairs,47.64397905759162,40.31413612565445,-7.329842931937175
+Ordinary CNN,no_chest,Nordic Walking,Vacuum Cleaning,0.5235602094240838,9.07504363001745,8.551483420593367
+Ordinary CNN,no_chest,Nordic Walking,Ironing,0.0,0.0,0.0
+Ordinary CNN,no_chest,Nordic Walking,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_chest,Ascending Stairs,Lying,1.7361111111111112,2.430555555555556,0.6944444444444444
+Ordinary CNN,no_chest,Ascending Stairs,Sitting,0.3472222222222222,1.0416666666666665,0.6944444444444444
+Ordinary CNN,no_chest,Ascending Stairs,Standing,3.4722222222222223,3.4722222222222223,0.0
+Ordinary CNN,no_chest,Ascending Stairs,Walking,0.6944444444444444,21.52777777777778,20.833333333333336
+Ordinary CNN,no_chest,Ascending Stairs,Running,0.0,0.0,0.0
+Ordinary CNN,no_chest,Ascending Stairs,Cycling,0.0,0.0,0.0
+Ordinary CNN,no_chest,Ascending Stairs,Nordic Walking,0.0,0.6944444444444444,0.6944444444444444
+Ordinary CNN,no_chest,Ascending Stairs,Descending Stairs,13.194444444444445,14.583333333333334,1.3888888888888895
+Ordinary CNN,no_chest,Ascending Stairs,Vacuum Cleaning,7.986111111111111,5.208333333333334,-2.777777777777777
+Ordinary CNN,no_chest,Ascending Stairs,Ironing,0.0,0.0,0.0
+Ordinary CNN,no_chest,Ascending Stairs,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_chest,Descending Stairs,Lying,0.4830917874396135,0.0,-0.4830917874396135
+Ordinary CNN,no_chest,Descending Stairs,Sitting,0.0,0.0,0.0
+Ordinary CNN,no_chest,Descending Stairs,Standing,4.830917874396135,4.830917874396135,0.0
+Ordinary CNN,no_chest,Descending Stairs,Walking,10.628019323671497,13.043478260869565,2.4154589371980673
+Ordinary CNN,no_chest,Descending Stairs,Running,0.0,0.0,0.0
+Ordinary CNN,no_chest,Descending Stairs,Cycling,0.0,0.966183574879227,0.966183574879227
+Ordinary CNN,no_chest,Descending Stairs,Nordic Walking,0.0,0.0,0.0
+Ordinary CNN,no_chest,Descending Stairs,Ascending Stairs,4.3478260869565215,5.797101449275362,1.4492753623188408
+Ordinary CNN,no_chest,Descending Stairs,Vacuum Cleaning,2.898550724637681,4.830917874396135,1.932367149758454
+Ordinary CNN,no_chest,Descending Stairs,Ironing,0.0,0.0,0.0
+Ordinary CNN,no_chest,Descending Stairs,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_chest,Vacuum Cleaning,Lying,1.7582417582417582,4.395604395604396,2.6373626373626378
+Ordinary CNN,no_chest,Vacuum Cleaning,Sitting,9.010989010989011,12.747252747252746,3.7362637362637354
+Ordinary CNN,no_chest,Vacuum Cleaning,Standing,3.296703296703297,18.021978021978022,14.725274725274726
+Ordinary CNN,no_chest,Vacuum Cleaning,Walking,0.43956043956043955,7.9120879120879115,7.472527472527473
+Ordinary CNN,no_chest,Vacuum Cleaning,Running,0.0,0.0,0.0
+Ordinary CNN,no_chest,Vacuum Cleaning,Cycling,16.7032967032967,3.076923076923077,-13.626373626373626
+Ordinary CNN,no_chest,Vacuum Cleaning,Nordic Walking,0.21978021978021978,0.43956043956043955,0.21978021978021978
+Ordinary CNN,no_chest,Vacuum Cleaning,Ascending Stairs,2.857142857142857,11.428571428571429,8.571428571428571
+Ordinary CNN,no_chest,Vacuum Cleaning,Descending Stairs,1.3186813186813187,5.4945054945054945,4.175824175824175
+Ordinary CNN,no_chest,Vacuum Cleaning,Ironing,3.9560439560439558,6.813186813186813,2.8571428571428568
+Ordinary CNN,no_chest,Vacuum Cleaning,Rope Jumping,0.0,1.3186813186813187,1.3186813186813187
+Ordinary CNN,no_chest,Ironing,Lying,0.32573289902280134,1.6286644951140066,1.3029315960912053
+Ordinary CNN,no_chest,Ironing,Sitting,0.4885993485342019,0.0,-0.4885993485342019
+Ordinary CNN,no_chest,Ironing,Standing,1.4657980456026058,1.3029315960912053,-0.16286644951140056
+Ordinary CNN,no_chest,Ironing,Walking,0.16286644951140067,0.4885993485342019,0.3257328990228013
+Ordinary CNN,no_chest,Ironing,Running,0.0,0.0,0.0
+Ordinary CNN,no_chest,Ironing,Cycling,4.723127035830619,27.19869706840391,22.47557003257329
+Ordinary CNN,no_chest,Ironing,Nordic Walking,0.0,0.16286644951140067,0.16286644951140067
+Ordinary CNN,no_chest,Ironing,Ascending Stairs,0.0,0.0,0.0
+Ordinary CNN,no_chest,Ironing,Descending Stairs,0.32573289902280134,0.0,-0.32573289902280134
+Ordinary CNN,no_chest,Ironing,Vacuum Cleaning,42.01954397394137,23.615635179153095,-18.403908794788276
+Ordinary CNN,no_chest,Ironing,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_chest,Rope Jumping,Lying,1.2195121951219512,0.0,-1.2195121951219512
+Ordinary CNN,no_chest,Rope Jumping,Sitting,9.75609756097561,6.097560975609756,-3.6585365853658542
+Ordinary CNN,no_chest,Rope Jumping,Standing,0.0,0.0,0.0
+Ordinary CNN,no_chest,Rope Jumping,Walking,0.0,21.951219512195124,21.951219512195124
+Ordinary CNN,no_chest,Rope Jumping,Running,0.0,0.0,0.0
+Ordinary CNN,no_chest,Rope Jumping,Cycling,0.0,0.0,0.0
+Ordinary CNN,no_chest,Rope Jumping,Nordic Walking,0.0,0.0,0.0
+Ordinary CNN,no_chest,Rope Jumping,Ascending Stairs,1.2195121951219512,4.878048780487805,3.6585365853658542
+Ordinary CNN,no_chest,Rope Jumping,Descending Stairs,70.73170731707317,56.09756097560976,-14.634146341463406
+Ordinary CNN,no_chest,Rope Jumping,Vacuum Cleaning,7.317073170731707,10.975609756097562,3.6585365853658542
+Ordinary CNN,no_chest,Rope Jumping,Ironing,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Lying,Sitting,0.0,0.6060606060606061,0.6060606060606061
+Ordinary CNN,no_ankle,Lying,Standing,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Lying,Walking,0.0,2.8282828282828283,2.8282828282828283
+Ordinary CNN,no_ankle,Lying,Running,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Lying,Cycling,0.0,0.20202020202020202,0.20202020202020202
+Ordinary CNN,no_ankle,Lying,Nordic Walking,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Lying,Ascending Stairs,0.40404040404040403,0.0,-0.40404040404040403
+Ordinary CNN,no_ankle,Lying,Descending Stairs,1.8181818181818181,0.8080808080808081,-1.01010101010101
+Ordinary CNN,no_ankle,Lying,Vacuum Cleaning,0.20202020202020202,0.20202020202020202,0.0
+Ordinary CNN,no_ankle,Lying,Ironing,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Lying,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Sitting,Lying,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Sitting,Standing,9.30232558139535,2.3255813953488373,-6.976744186046512
+Ordinary CNN,no_ankle,Sitting,Walking,0.0,0.29069767441860467,0.29069767441860467
+Ordinary CNN,no_ankle,Sitting,Running,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Sitting,Cycling,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Sitting,Nordic Walking,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Sitting,Ascending Stairs,0.29069767441860467,0.5813953488372093,0.29069767441860467
+Ordinary CNN,no_ankle,Sitting,Descending Stairs,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Sitting,Vacuum Cleaning,2.9069767441860463,2.0348837209302326,-0.8720930232558137
+Ordinary CNN,no_ankle,Sitting,Ironing,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Sitting,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Standing,Lying,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Standing,Sitting,4.365079365079365,4.9603174603174605,0.5952380952380952
+Ordinary CNN,no_ankle,Standing,Walking,1.7857142857142856,5.952380952380952,4.166666666666666
+Ordinary CNN,no_ankle,Standing,Running,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Standing,Cycling,0.5952380952380952,0.5952380952380952,0.0
+Ordinary CNN,no_ankle,Standing,Nordic Walking,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Standing,Ascending Stairs,0.1984126984126984,0.0,-0.1984126984126984
+Ordinary CNN,no_ankle,Standing,Descending Stairs,1.5873015873015872,0.3968253968253968,-1.1904761904761905
+Ordinary CNN,no_ankle,Standing,Vacuum Cleaning,6.349206349206349,5.357142857142857,-0.992063492063492
+Ordinary CNN,no_ankle,Standing,Ironing,0.0,0.1984126984126984,0.1984126984126984
+Ordinary CNN,no_ankle,Standing,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Walking,Lying,0.0,0.31007751937984496,0.31007751937984496
+Ordinary CNN,no_ankle,Walking,Sitting,1.550387596899225,8.062015503875969,6.511627906976744
+Ordinary CNN,no_ankle,Walking,Standing,0.6201550387596899,21.86046511627907,21.240310077519382
+Ordinary CNN,no_ankle,Walking,Running,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Walking,Cycling,0.0,0.15503875968992248,0.15503875968992248
+Ordinary CNN,no_ankle,Walking,Nordic Walking,0.0,0.15503875968992248,0.15503875968992248
+Ordinary CNN,no_ankle,Walking,Ascending Stairs,0.9302325581395349,3.10077519379845,2.1705426356589146
+Ordinary CNN,no_ankle,Walking,Descending Stairs,46.51162790697674,15.193798449612403,-31.317829457364343
+Ordinary CNN,no_ankle,Walking,Vacuum Cleaning,0.31007751937984496,25.116279069767444,24.8062015503876
+Ordinary CNN,no_ankle,Walking,Ironing,0.0,0.31007751937984496,0.31007751937984496
+Ordinary CNN,no_ankle,Walking,Rope Jumping,0.0,0.15503875968992248,0.15503875968992248
+Ordinary CNN,no_ankle,Running,Lying,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Running,Sitting,3.5175879396984926,3.015075376884422,-0.5025125628140704
+Ordinary CNN,no_ankle,Running,Standing,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Running,Walking,6.532663316582915,7.035175879396985,0.5025125628140698
+Ordinary CNN,no_ankle,Running,Cycling,0.0,3.015075376884422,3.015075376884422
+Ordinary CNN,no_ankle,Running,Nordic Walking,0.5025125628140703,0.0,-0.5025125628140703
+Ordinary CNN,no_ankle,Running,Ascending Stairs,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Running,Descending Stairs,75.87939698492463,64.82412060301507,-11.05527638190954
+Ordinary CNN,no_ankle,Running,Vacuum Cleaning,0.0,9.045226130653267,9.045226130653267
+Ordinary CNN,no_ankle,Running,Ironing,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Running,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Cycling,Lying,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Cycling,Sitting,7.322175732217573,5.02092050209205,-2.301255230125523
+Ordinary CNN,no_ankle,Cycling,Standing,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Cycling,Walking,1.6736401673640167,0.0,-1.6736401673640167
+Ordinary CNN,no_ankle,Cycling,Running,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Cycling,Nordic Walking,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Cycling,Ascending Stairs,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Cycling,Descending Stairs,1.2552301255230125,0.0,-1.2552301255230125
+Ordinary CNN,no_ankle,Cycling,Vacuum Cleaning,15.062761506276152,0.8368200836820083,-14.225941422594143
+Ordinary CNN,no_ankle,Cycling,Ironing,0.41841004184100417,0.0,-0.41841004184100417
+Ordinary CNN,no_ankle,Cycling,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Nordic Walking,Lying,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Nordic Walking,Sitting,1.3961605584642234,26.352530541012214,24.95636998254799
+Ordinary CNN,no_ankle,Nordic Walking,Standing,0.6980802792321117,0.0,-0.6980802792321117
+Ordinary CNN,no_ankle,Nordic Walking,Walking,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Nordic Walking,Running,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Nordic Walking,Cycling,0.17452006980802792,0.6980802792321117,0.5235602094240838
+Ordinary CNN,no_ankle,Nordic Walking,Ascending Stairs,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Nordic Walking,Descending Stairs,47.64397905759162,0.17452006980802792,-47.4694589877836
+Ordinary CNN,no_ankle,Nordic Walking,Vacuum Cleaning,0.5235602094240838,28.272251308900525,27.748691099476442
+Ordinary CNN,no_ankle,Nordic Walking,Ironing,0.0,11.169284467713787,11.169284467713787
+Ordinary CNN,no_ankle,Nordic Walking,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Ascending Stairs,Lying,1.7361111111111112,3.125,1.3888888888888888
+Ordinary CNN,no_ankle,Ascending Stairs,Sitting,0.3472222222222222,1.0416666666666665,0.6944444444444444
+Ordinary CNN,no_ankle,Ascending Stairs,Standing,3.4722222222222223,2.430555555555556,-1.0416666666666667
+Ordinary CNN,no_ankle,Ascending Stairs,Walking,0.6944444444444444,2.430555555555556,1.7361111111111112
+Ordinary CNN,no_ankle,Ascending Stairs,Running,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Ascending Stairs,Cycling,0.0,1.3888888888888888,1.3888888888888888
+Ordinary CNN,no_ankle,Ascending Stairs,Nordic Walking,0.0,6.944444444444445,6.944444444444445
+Ordinary CNN,no_ankle,Ascending Stairs,Descending Stairs,13.194444444444445,13.88888888888889,0.6944444444444448
+Ordinary CNN,no_ankle,Ascending Stairs,Vacuum Cleaning,7.986111111111111,12.5,4.513888888888889
+Ordinary CNN,no_ankle,Ascending Stairs,Ironing,0.0,1.7361111111111112,1.7361111111111112
+Ordinary CNN,no_ankle,Ascending Stairs,Rope Jumping,0.0,6.597222222222222,6.597222222222222
+Ordinary CNN,no_ankle,Descending Stairs,Lying,0.4830917874396135,4.3478260869565215,3.864734299516908
+Ordinary CNN,no_ankle,Descending Stairs,Sitting,0.0,2.4154589371980677,2.4154589371980677
+Ordinary CNN,no_ankle,Descending Stairs,Standing,4.830917874396135,4.3478260869565215,-0.48309178743961356
+Ordinary CNN,no_ankle,Descending Stairs,Walking,10.628019323671497,4.3478260869565215,-6.280193236714976
+Ordinary CNN,no_ankle,Descending Stairs,Running,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Descending Stairs,Cycling,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Descending Stairs,Nordic Walking,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Descending Stairs,Ascending Stairs,4.3478260869565215,7.246376811594203,2.8985507246376816
+Ordinary CNN,no_ankle,Descending Stairs,Vacuum Cleaning,2.898550724637681,27.536231884057973,24.637681159420293
+Ordinary CNN,no_ankle,Descending Stairs,Ironing,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Descending Stairs,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Vacuum Cleaning,Lying,1.7582417582417582,0.43956043956043955,-1.3186813186813187
+Ordinary CNN,no_ankle,Vacuum Cleaning,Sitting,9.010989010989011,8.35164835164835,-0.6593406593406598
+Ordinary CNN,no_ankle,Vacuum Cleaning,Standing,3.296703296703297,1.098901098901099,-2.1978021978021975
+Ordinary CNN,no_ankle,Vacuum Cleaning,Walking,0.43956043956043955,0.43956043956043955,0.0
+Ordinary CNN,no_ankle,Vacuum Cleaning,Running,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Vacuum Cleaning,Cycling,16.7032967032967,26.153846153846157,9.450549450549453
+Ordinary CNN,no_ankle,Vacuum Cleaning,Nordic Walking,0.21978021978021978,0.21978021978021978,0.0
+Ordinary CNN,no_ankle,Vacuum Cleaning,Ascending Stairs,2.857142857142857,2.197802197802198,-0.6593406593406591
+Ordinary CNN,no_ankle,Vacuum Cleaning,Descending Stairs,1.3186813186813187,0.6593406593406593,-0.6593406593406593
+Ordinary CNN,no_ankle,Vacuum Cleaning,Ironing,3.9560439560439558,0.43956043956043955,-3.5164835164835164
+Ordinary CNN,no_ankle,Vacuum Cleaning,Rope Jumping,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Ironing,Lying,0.32573289902280134,0.0,-0.32573289902280134
+Ordinary CNN,no_ankle,Ironing,Sitting,0.4885993485342019,0.8143322475570033,0.32573289902280134
+Ordinary CNN,no_ankle,Ironing,Standing,1.4657980456026058,4.5602605863192185,3.0944625407166124
+Ordinary CNN,no_ankle,Ironing,Walking,0.16286644951140067,0.0,-0.16286644951140067
+Ordinary CNN,no_ankle,Ironing,Running,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Ironing,Cycling,4.723127035830619,28.175895765472315,23.452768729641697
+Ordinary CNN,no_ankle,Ironing,Nordic Walking,0.0,1.3029315960912053,1.3029315960912053
+Ordinary CNN,no_ankle,Ironing,Ascending Stairs,0.0,0.4885993485342019,0.4885993485342019
+Ordinary CNN,no_ankle,Ironing,Descending Stairs,0.32573289902280134,0.32573289902280134,0.0
+Ordinary CNN,no_ankle,Ironing,Vacuum Cleaning,42.01954397394137,33.71335504885993,-8.306188925081436
+Ordinary CNN,no_ankle,Ironing,Rope Jumping,0.0,0.32573289902280134,0.32573289902280134
+Ordinary CNN,no_ankle,Rope Jumping,Lying,1.2195121951219512,1.2195121951219512,0.0
+Ordinary CNN,no_ankle,Rope Jumping,Sitting,9.75609756097561,13.414634146341465,3.6585365853658542
+Ordinary CNN,no_ankle,Rope Jumping,Standing,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Rope Jumping,Walking,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Rope Jumping,Running,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Rope Jumping,Cycling,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Rope Jumping,Nordic Walking,0.0,0.0,0.0
+Ordinary CNN,no_ankle,Rope Jumping,Ascending Stairs,1.2195121951219512,0.0,-1.2195121951219512
+Ordinary CNN,no_ankle,Rope Jumping,Descending Stairs,70.73170731707317,78.04878048780488,7.317073170731714
+Ordinary CNN,no_ankle,Rope Jumping,Vacuum Cleaning,7.317073170731707,7.317073170731707,0.0
+Ordinary CNN,no_ankle,Rope Jumping,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Lying,Sitting,0.0,0.20202020202020202,0.20202020202020202
+Sensor-Dropout CNN,no_wrist,Lying,Standing,0.0,0.6060606060606061,0.6060606060606061
+Sensor-Dropout CNN,no_wrist,Lying,Walking,0.0,0.8080808080808081,0.8080808080808081
+Sensor-Dropout CNN,no_wrist,Lying,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Lying,Cycling,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Lying,Nordic Walking,0.0,0.20202020202020202,0.20202020202020202
+Sensor-Dropout CNN,no_wrist,Lying,Ascending Stairs,0.20202020202020202,0.8080808080808081,0.6060606060606061
+Sensor-Dropout CNN,no_wrist,Lying,Descending Stairs,1.8181818181818181,0.40404040404040403,-1.4141414141414141
+Sensor-Dropout CNN,no_wrist,Lying,Vacuum Cleaning,0.20202020202020202,0.20202020202020202,0.0
+Sensor-Dropout CNN,no_wrist,Lying,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Lying,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Sitting,Lying,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Sitting,Standing,1.744186046511628,65.98837209302324,64.24418604651162
+Sensor-Dropout CNN,no_wrist,Sitting,Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Sitting,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Sitting,Cycling,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Sitting,Nordic Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Sitting,Ascending Stairs,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Sitting,Descending Stairs,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Sitting,Vacuum Cleaning,3.77906976744186,1.1627906976744187,-2.6162790697674416
+Sensor-Dropout CNN,no_wrist,Sitting,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Sitting,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Standing,Lying,8.333333333333332,14.285714285714285,5.952380952380952
+Sensor-Dropout CNN,no_wrist,Standing,Sitting,23.214285714285715,37.10317460317461,13.88888888888889
+Sensor-Dropout CNN,no_wrist,Standing,Walking,13.88888888888889,6.349206349206349,-7.53968253968254
+Sensor-Dropout CNN,no_wrist,Standing,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Standing,Cycling,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Standing,Nordic Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Standing,Ascending Stairs,0.0,0.3968253968253968,0.3968253968253968
+Sensor-Dropout CNN,no_wrist,Standing,Descending Stairs,0.1984126984126984,0.7936507936507936,0.5952380952380952
+Sensor-Dropout CNN,no_wrist,Standing,Vacuum Cleaning,4.563492063492063,0.3968253968253968,-4.166666666666666
+Sensor-Dropout CNN,no_wrist,Standing,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Standing,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Walking,Lying,0.46511627906976744,0.0,-0.46511627906976744
+Sensor-Dropout CNN,no_wrist,Walking,Sitting,1.3953488372093024,2.3255813953488373,0.9302325581395349
+Sensor-Dropout CNN,no_wrist,Walking,Standing,0.15503875968992248,0.0,-0.15503875968992248
+Sensor-Dropout CNN,no_wrist,Walking,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Walking,Cycling,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Walking,Nordic Walking,0.6201550387596899,7.441860465116279,6.821705426356589
+Sensor-Dropout CNN,no_wrist,Walking,Ascending Stairs,0.15503875968992248,0.0,-0.15503875968992248
+Sensor-Dropout CNN,no_wrist,Walking,Descending Stairs,45.73643410852713,30.387596899224807,-15.348837209302324
+Sensor-Dropout CNN,no_wrist,Walking,Vacuum Cleaning,0.9302325581395349,0.31007751937984496,-0.6201550387596899
+Sensor-Dropout CNN,no_wrist,Walking,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Walking,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Running,Lying,1.0050251256281406,0.0,-1.0050251256281406
+Sensor-Dropout CNN,no_wrist,Running,Sitting,3.5175879396984926,1.0050251256281406,-2.5125628140703515
+Sensor-Dropout CNN,no_wrist,Running,Standing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Running,Walking,3.5175879396984926,7.537688442211055,4.0201005025125625
+Sensor-Dropout CNN,no_wrist,Running,Cycling,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Running,Nordic Walking,0.0,0.5025125628140703,0.5025125628140703
+Sensor-Dropout CNN,no_wrist,Running,Ascending Stairs,18.592964824120603,36.18090452261307,17.587939698492463
+Sensor-Dropout CNN,no_wrist,Running,Descending Stairs,59.2964824120603,10.552763819095476,-48.743718592964825
+Sensor-Dropout CNN,no_wrist,Running,Vacuum Cleaning,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Running,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Running,Rope Jumping,0.0,30.65326633165829,30.65326633165829
+Sensor-Dropout CNN,no_wrist,Cycling,Lying,3.556485355648536,2.510460251046025,-1.0460251046025109
+Sensor-Dropout CNN,no_wrist,Cycling,Sitting,1.882845188284519,4.811715481171548,2.928870292887029
+Sensor-Dropout CNN,no_wrist,Cycling,Standing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Cycling,Walking,0.20920502092050208,10.460251046025103,10.251046025104602
+Sensor-Dropout CNN,no_wrist,Cycling,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Cycling,Nordic Walking,0.0,11.715481171548117,11.715481171548117
+Sensor-Dropout CNN,no_wrist,Cycling,Ascending Stairs,1.0460251046025104,14.01673640167364,12.97071129707113
+Sensor-Dropout CNN,no_wrist,Cycling,Descending Stairs,5.648535564853557,1.2552301255230125,-4.393305439330544
+Sensor-Dropout CNN,no_wrist,Cycling,Vacuum Cleaning,5.857740585774058,10.460251046025103,4.602510460251046
+Sensor-Dropout CNN,no_wrist,Cycling,Ironing,2.510460251046025,0.20920502092050208,-2.301255230125523
+Sensor-Dropout CNN,no_wrist,Cycling,Rope Jumping,0.0,0.20920502092050208,0.20920502092050208
+Sensor-Dropout CNN,no_wrist,Nordic Walking,Lying,3.315881326352531,0.0,-3.315881326352531
+Sensor-Dropout CNN,no_wrist,Nordic Walking,Sitting,4.886561954624781,1.3961605584642234,-3.4904013961605584
+Sensor-Dropout CNN,no_wrist,Nordic Walking,Standing,0.0,0.8726003490401396,0.8726003490401396
+Sensor-Dropout CNN,no_wrist,Nordic Walking,Walking,0.0,28.272251308900525,28.272251308900525
+Sensor-Dropout CNN,no_wrist,Nordic Walking,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Nordic Walking,Cycling,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Nordic Walking,Ascending Stairs,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Nordic Walking,Descending Stairs,42.059336823734725,23.036649214659686,-19.022687609075042
+Sensor-Dropout CNN,no_wrist,Nordic Walking,Vacuum Cleaning,0.34904013961605584,0.0,-0.34904013961605584
+Sensor-Dropout CNN,no_wrist,Nordic Walking,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Nordic Walking,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Ascending Stairs,Lying,2.7777777777777777,1.0416666666666665,-1.7361111111111112
+Sensor-Dropout CNN,no_wrist,Ascending Stairs,Sitting,1.3888888888888888,1.3888888888888888,0.0
+Sensor-Dropout CNN,no_wrist,Ascending Stairs,Standing,2.7777777777777777,3.8194444444444446,1.0416666666666672
+Sensor-Dropout CNN,no_wrist,Ascending Stairs,Walking,4.166666666666666,6.597222222222222,2.430555555555556
+Sensor-Dropout CNN,no_wrist,Ascending Stairs,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Ascending Stairs,Cycling,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Ascending Stairs,Nordic Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Ascending Stairs,Descending Stairs,6.25,8.333333333333332,2.083333333333333
+Sensor-Dropout CNN,no_wrist,Ascending Stairs,Vacuum Cleaning,0.0,6.25,6.25
+Sensor-Dropout CNN,no_wrist,Ascending Stairs,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Ascending Stairs,Rope Jumping,0.0,4.861111111111112,4.861111111111112
+Sensor-Dropout CNN,no_wrist,Descending Stairs,Lying,3.3816425120772946,0.0,-3.3816425120772946
+Sensor-Dropout CNN,no_wrist,Descending Stairs,Sitting,1.4492753623188406,1.4492753623188406,0.0
+Sensor-Dropout CNN,no_wrist,Descending Stairs,Standing,5.314009661835748,3.3816425120772946,-1.9323671497584543
+Sensor-Dropout CNN,no_wrist,Descending Stairs,Walking,0.4830917874396135,4.830917874396135,4.3478260869565215
+Sensor-Dropout CNN,no_wrist,Descending Stairs,Running,0.0,0.4830917874396135,0.4830917874396135
+Sensor-Dropout CNN,no_wrist,Descending Stairs,Cycling,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Descending Stairs,Nordic Walking,0.0,0.4830917874396135,0.4830917874396135
+Sensor-Dropout CNN,no_wrist,Descending Stairs,Ascending Stairs,8.212560386473431,5.797101449275362,-2.415458937198068
+Sensor-Dropout CNN,no_wrist,Descending Stairs,Vacuum Cleaning,0.4830917874396135,1.4492753623188406,0.9661835748792271
+Sensor-Dropout CNN,no_wrist,Descending Stairs,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Descending Stairs,Rope Jumping,1.932367149758454,12.077294685990339,10.144927536231883
+Sensor-Dropout CNN,no_wrist,Vacuum Cleaning,Lying,2.197802197802198,0.0,-2.197802197802198
+Sensor-Dropout CNN,no_wrist,Vacuum Cleaning,Sitting,4.835164835164836,9.45054945054945,4.615384615384615
+Sensor-Dropout CNN,no_wrist,Vacuum Cleaning,Standing,1.098901098901099,1.098901098901099,0.0
+Sensor-Dropout CNN,no_wrist,Vacuum Cleaning,Walking,0.43956043956043955,0.8791208791208791,0.43956043956043955
+Sensor-Dropout CNN,no_wrist,Vacuum Cleaning,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Vacuum Cleaning,Cycling,3.296703296703297,0.0,-3.296703296703297
+Sensor-Dropout CNN,no_wrist,Vacuum Cleaning,Nordic Walking,0.0,2.197802197802198,2.197802197802198
+Sensor-Dropout CNN,no_wrist,Vacuum Cleaning,Ascending Stairs,0.21978021978021978,0.8791208791208791,0.6593406593406593
+Sensor-Dropout CNN,no_wrist,Vacuum Cleaning,Descending Stairs,1.3186813186813187,1.7582417582417582,0.43956043956043955
+Sensor-Dropout CNN,no_wrist,Vacuum Cleaning,Ironing,0.0,0.43956043956043955,0.43956043956043955
+Sensor-Dropout CNN,no_wrist,Vacuum Cleaning,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Ironing,Lying,0.8143322475570033,0.8143322475570033,0.0
+Sensor-Dropout CNN,no_wrist,Ironing,Sitting,6.840390879478828,12.052117263843648,5.2117263843648205
+Sensor-Dropout CNN,no_wrist,Ironing,Standing,1.6286644951140066,12.37785016286645,10.749185667752442
+Sensor-Dropout CNN,no_wrist,Ironing,Walking,0.0,1.6286644951140066,1.6286644951140066
+Sensor-Dropout CNN,no_wrist,Ironing,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Ironing,Cycling,1.9543973941368076,8.631921824104234,6.677524429967427
+Sensor-Dropout CNN,no_wrist,Ironing,Nordic Walking,0.0,1.3029315960912053,1.3029315960912053
+Sensor-Dropout CNN,no_wrist,Ironing,Ascending Stairs,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Ironing,Descending Stairs,7.491856677524431,13.680781758957655,6.188925081433225
+Sensor-Dropout CNN,no_wrist,Ironing,Vacuum Cleaning,33.71335504885993,8.957654723127035,-24.7557003257329
+Sensor-Dropout CNN,no_wrist,Ironing,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Rope Jumping,Lying,13.414634146341465,0.0,-13.414634146341465
+Sensor-Dropout CNN,no_wrist,Rope Jumping,Sitting,4.878048780487805,1.2195121951219512,-3.6585365853658542
+Sensor-Dropout CNN,no_wrist,Rope Jumping,Standing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Rope Jumping,Walking,0.0,10.975609756097562,10.975609756097562
+Sensor-Dropout CNN,no_wrist,Rope Jumping,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Rope Jumping,Cycling,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Rope Jumping,Nordic Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Rope Jumping,Ascending Stairs,1.2195121951219512,3.6585365853658534,2.4390243902439024
+Sensor-Dropout CNN,no_wrist,Rope Jumping,Descending Stairs,46.34146341463415,13.414634146341465,-32.926829268292686
+Sensor-Dropout CNN,no_wrist,Rope Jumping,Vacuum Cleaning,0.0,0.0,0.0
+Sensor-Dropout CNN,no_wrist,Rope Jumping,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Lying,Sitting,0.0,45.656565656565654,45.656565656565654
+Sensor-Dropout CNN,no_chest,Lying,Standing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Lying,Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Lying,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Lying,Cycling,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Lying,Nordic Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Lying,Ascending Stairs,0.20202020202020202,0.0,-0.20202020202020202
+Sensor-Dropout CNN,no_chest,Lying,Descending Stairs,1.8181818181818181,2.2222222222222223,0.4040404040404042
+Sensor-Dropout CNN,no_chest,Lying,Vacuum Cleaning,0.20202020202020202,0.20202020202020202,0.0
+Sensor-Dropout CNN,no_chest,Lying,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Lying,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Sitting,Lying,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Sitting,Standing,1.744186046511628,2.0348837209302326,0.29069767441860483
+Sensor-Dropout CNN,no_chest,Sitting,Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Sitting,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Sitting,Cycling,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Sitting,Nordic Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Sitting,Ascending Stairs,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Sitting,Descending Stairs,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Sitting,Vacuum Cleaning,3.77906976744186,66.86046511627907,63.08139534883721
+Sensor-Dropout CNN,no_chest,Sitting,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Sitting,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Standing,Lying,8.333333333333332,20.634920634920633,12.3015873015873
+Sensor-Dropout CNN,no_chest,Standing,Sitting,23.214285714285715,14.285714285714285,-8.92857142857143
+Sensor-Dropout CNN,no_chest,Standing,Walking,13.88888888888889,0.3968253968253968,-13.492063492063494
+Sensor-Dropout CNN,no_chest,Standing,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Standing,Cycling,0.0,7.341269841269842,7.341269841269842
+Sensor-Dropout CNN,no_chest,Standing,Nordic Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Standing,Ascending Stairs,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Standing,Descending Stairs,0.1984126984126984,0.0,-0.1984126984126984
+Sensor-Dropout CNN,no_chest,Standing,Vacuum Cleaning,4.563492063492063,16.666666666666664,12.103174603174601
+Sensor-Dropout CNN,no_chest,Standing,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Standing,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Walking,Lying,0.46511627906976744,0.6201550387596899,0.15503875968992248
+Sensor-Dropout CNN,no_chest,Walking,Sitting,1.3953488372093024,0.7751937984496124,-0.6201550387596899
+Sensor-Dropout CNN,no_chest,Walking,Standing,0.15503875968992248,0.0,-0.15503875968992248
+Sensor-Dropout CNN,no_chest,Walking,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Walking,Cycling,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Walking,Nordic Walking,0.6201550387596899,14.108527131782948,13.488372093023257
+Sensor-Dropout CNN,no_chest,Walking,Ascending Stairs,0.15503875968992248,0.0,-0.15503875968992248
+Sensor-Dropout CNN,no_chest,Walking,Descending Stairs,45.73643410852713,45.89147286821705,0.15503875968992387
+Sensor-Dropout CNN,no_chest,Walking,Vacuum Cleaning,0.9302325581395349,2.7906976744186047,1.8604651162790697
+Sensor-Dropout CNN,no_chest,Walking,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Walking,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Running,Lying,1.0050251256281406,1.0050251256281406,0.0
+Sensor-Dropout CNN,no_chest,Running,Sitting,3.5175879396984926,2.512562814070352,-1.0050251256281406
+Sensor-Dropout CNN,no_chest,Running,Standing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Running,Walking,3.5175879396984926,0.5025125628140703,-3.015075376884422
+Sensor-Dropout CNN,no_chest,Running,Cycling,0.0,2.512562814070352,2.512562814070352
+Sensor-Dropout CNN,no_chest,Running,Nordic Walking,0.0,0.5025125628140703,0.5025125628140703
+Sensor-Dropout CNN,no_chest,Running,Ascending Stairs,18.592964824120603,1.0050251256281406,-17.587939698492463
+Sensor-Dropout CNN,no_chest,Running,Descending Stairs,59.2964824120603,76.88442211055276,17.587939698492463
+Sensor-Dropout CNN,no_chest,Running,Vacuum Cleaning,0.0,1.0050251256281406,1.0050251256281406
+Sensor-Dropout CNN,no_chest,Running,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Running,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Cycling,Lying,3.556485355648536,2.510460251046025,-1.0460251046025109
+Sensor-Dropout CNN,no_chest,Cycling,Sitting,1.882845188284519,0.6276150627615062,-1.2552301255230127
+Sensor-Dropout CNN,no_chest,Cycling,Standing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Cycling,Walking,0.20920502092050208,1.0460251046025104,0.8368200836820083
+Sensor-Dropout CNN,no_chest,Cycling,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Cycling,Nordic Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Cycling,Ascending Stairs,1.0460251046025104,0.0,-1.0460251046025104
+Sensor-Dropout CNN,no_chest,Cycling,Descending Stairs,5.648535564853557,18.200836820083683,12.552301255230125
+Sensor-Dropout CNN,no_chest,Cycling,Vacuum Cleaning,5.857740585774058,9.832635983263598,3.9748953974895405
+Sensor-Dropout CNN,no_chest,Cycling,Ironing,2.510460251046025,6.694560669456067,4.184100418410042
+Sensor-Dropout CNN,no_chest,Cycling,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Nordic Walking,Lying,3.315881326352531,2.6178010471204187,-0.6980802792321119
+Sensor-Dropout CNN,no_chest,Nordic Walking,Sitting,4.886561954624781,0.6980802792321117,-4.18848167539267
+Sensor-Dropout CNN,no_chest,Nordic Walking,Standing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Nordic Walking,Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Nordic Walking,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Nordic Walking,Cycling,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Nordic Walking,Ascending Stairs,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Nordic Walking,Descending Stairs,42.059336823734725,28.097731239092493,-13.961605584642234
+Sensor-Dropout CNN,no_chest,Nordic Walking,Vacuum Cleaning,0.34904013961605584,19.19720767888307,18.848167539267017
+Sensor-Dropout CNN,no_chest,Nordic Walking,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Nordic Walking,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Ascending Stairs,Lying,2.7777777777777777,3.4722222222222223,0.6944444444444448
+Sensor-Dropout CNN,no_chest,Ascending Stairs,Sitting,1.3888888888888888,0.3472222222222222,-1.0416666666666665
+Sensor-Dropout CNN,no_chest,Ascending Stairs,Standing,2.7777777777777777,1.7361111111111112,-1.0416666666666665
+Sensor-Dropout CNN,no_chest,Ascending Stairs,Walking,4.166666666666666,0.3472222222222222,-3.819444444444444
+Sensor-Dropout CNN,no_chest,Ascending Stairs,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Ascending Stairs,Cycling,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Ascending Stairs,Nordic Walking,0.0,0.3472222222222222,0.3472222222222222
+Sensor-Dropout CNN,no_chest,Ascending Stairs,Descending Stairs,6.25,17.01388888888889,10.76388888888889
+Sensor-Dropout CNN,no_chest,Ascending Stairs,Vacuum Cleaning,0.0,25.0,25.0
+Sensor-Dropout CNN,no_chest,Ascending Stairs,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Ascending Stairs,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Descending Stairs,Lying,3.3816425120772946,1.4492753623188406,-1.9323671497584536
+Sensor-Dropout CNN,no_chest,Descending Stairs,Sitting,1.4492753623188406,0.4830917874396135,-0.9661835748792271
+Sensor-Dropout CNN,no_chest,Descending Stairs,Standing,5.314009661835748,2.898550724637681,-2.4154589371980677
+Sensor-Dropout CNN,no_chest,Descending Stairs,Walking,0.4830917874396135,0.0,-0.4830917874396135
+Sensor-Dropout CNN,no_chest,Descending Stairs,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Descending Stairs,Cycling,0.0,0.4830917874396135,0.4830917874396135
+Sensor-Dropout CNN,no_chest,Descending Stairs,Nordic Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Descending Stairs,Ascending Stairs,8.212560386473431,8.695652173913043,0.4830917874396129
+Sensor-Dropout CNN,no_chest,Descending Stairs,Vacuum Cleaning,0.4830917874396135,9.66183574879227,9.178743961352657
+Sensor-Dropout CNN,no_chest,Descending Stairs,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Descending Stairs,Rope Jumping,1.932367149758454,0.0,-1.932367149758454
+Sensor-Dropout CNN,no_chest,Vacuum Cleaning,Lying,2.197802197802198,0.43956043956043955,-1.7582417582417582
+Sensor-Dropout CNN,no_chest,Vacuum Cleaning,Sitting,4.835164835164836,3.296703296703297,-1.5384615384615385
+Sensor-Dropout CNN,no_chest,Vacuum Cleaning,Standing,1.098901098901099,0.0,-1.098901098901099
+Sensor-Dropout CNN,no_chest,Vacuum Cleaning,Walking,0.43956043956043955,1.098901098901099,0.6593406593406594
+Sensor-Dropout CNN,no_chest,Vacuum Cleaning,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Vacuum Cleaning,Cycling,3.296703296703297,2.6373626373626373,-0.6593406593406594
+Sensor-Dropout CNN,no_chest,Vacuum Cleaning,Nordic Walking,0.0,0.43956043956043955,0.43956043956043955
+Sensor-Dropout CNN,no_chest,Vacuum Cleaning,Ascending Stairs,0.21978021978021978,0.0,-0.21978021978021978
+Sensor-Dropout CNN,no_chest,Vacuum Cleaning,Descending Stairs,1.3186813186813187,0.8791208791208791,-0.43956043956043955
+Sensor-Dropout CNN,no_chest,Vacuum Cleaning,Ironing,0.0,1.098901098901099,1.098901098901099
+Sensor-Dropout CNN,no_chest,Vacuum Cleaning,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Ironing,Lying,0.8143322475570033,3.420195439739414,2.6058631921824107
+Sensor-Dropout CNN,no_chest,Ironing,Sitting,6.840390879478828,1.3029315960912053,-5.537459283387623
+Sensor-Dropout CNN,no_chest,Ironing,Standing,1.6286644951140066,0.9771986970684038,-0.6514657980456027
+Sensor-Dropout CNN,no_chest,Ironing,Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Ironing,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Ironing,Cycling,1.9543973941368076,29.80456026058632,27.850162866449512
+Sensor-Dropout CNN,no_chest,Ironing,Nordic Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Ironing,Ascending Stairs,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Ironing,Descending Stairs,7.491856677524431,0.0,-7.491856677524431
+Sensor-Dropout CNN,no_chest,Ironing,Vacuum Cleaning,33.71335504885993,21.49837133550489,-12.214983713355046
+Sensor-Dropout CNN,no_chest,Ironing,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Rope Jumping,Lying,13.414634146341465,8.536585365853659,-4.878048780487805
+Sensor-Dropout CNN,no_chest,Rope Jumping,Sitting,4.878048780487805,4.878048780487805,0.0
+Sensor-Dropout CNN,no_chest,Rope Jumping,Standing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Rope Jumping,Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Rope Jumping,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Rope Jumping,Cycling,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Rope Jumping,Nordic Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_chest,Rope Jumping,Ascending Stairs,1.2195121951219512,17.073170731707318,15.853658536585366
+Sensor-Dropout CNN,no_chest,Rope Jumping,Descending Stairs,46.34146341463415,59.756097560975604,13.41463414634146
+Sensor-Dropout CNN,no_chest,Rope Jumping,Vacuum Cleaning,0.0,9.75609756097561,9.75609756097561
+Sensor-Dropout CNN,no_chest,Rope Jumping,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Lying,Sitting,0.0,0.8080808080808081,0.8080808080808081
+Sensor-Dropout CNN,no_ankle,Lying,Standing,0.0,0.6060606060606061,0.6060606060606061
+Sensor-Dropout CNN,no_ankle,Lying,Walking,0.0,2.0202020202020203,2.0202020202020203
+Sensor-Dropout CNN,no_ankle,Lying,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Lying,Cycling,0.0,0.20202020202020202,0.20202020202020202
+Sensor-Dropout CNN,no_ankle,Lying,Nordic Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Lying,Ascending Stairs,0.20202020202020202,0.0,-0.20202020202020202
+Sensor-Dropout CNN,no_ankle,Lying,Descending Stairs,1.8181818181818181,0.40404040404040403,-1.4141414141414141
+Sensor-Dropout CNN,no_ankle,Lying,Vacuum Cleaning,0.20202020202020202,0.20202020202020202,0.0
+Sensor-Dropout CNN,no_ankle,Lying,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Lying,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Sitting,Lying,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Sitting,Standing,1.744186046511628,2.3255813953488373,0.5813953488372093
+Sensor-Dropout CNN,no_ankle,Sitting,Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Sitting,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Sitting,Cycling,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Sitting,Nordic Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Sitting,Ascending Stairs,0.0,0.29069767441860467,0.29069767441860467
+Sensor-Dropout CNN,no_ankle,Sitting,Descending Stairs,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Sitting,Vacuum Cleaning,3.77906976744186,1.744186046511628,-2.034883720930232
+Sensor-Dropout CNN,no_ankle,Sitting,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Sitting,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Standing,Lying,8.333333333333332,0.0,-8.333333333333332
+Sensor-Dropout CNN,no_ankle,Standing,Sitting,23.214285714285715,25.198412698412696,1.9841269841269826
+Sensor-Dropout CNN,no_ankle,Standing,Walking,13.88888888888889,0.5952380952380952,-13.293650793650794
+Sensor-Dropout CNN,no_ankle,Standing,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Standing,Cycling,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Standing,Nordic Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Standing,Ascending Stairs,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Standing,Descending Stairs,0.1984126984126984,0.1984126984126984,0.0
+Sensor-Dropout CNN,no_ankle,Standing,Vacuum Cleaning,4.563492063492063,1.1904761904761905,-3.373015873015873
+Sensor-Dropout CNN,no_ankle,Standing,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Standing,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Walking,Lying,0.46511627906976744,2.945736434108527,2.4806201550387597
+Sensor-Dropout CNN,no_ankle,Walking,Sitting,1.3953488372093024,6.3565891472868215,4.961240310077519
+Sensor-Dropout CNN,no_ankle,Walking,Standing,0.15503875968992248,2.1705426356589146,2.0155038759689923
+Sensor-Dropout CNN,no_ankle,Walking,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Walking,Cycling,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Walking,Nordic Walking,0.6201550387596899,0.31007751937984496,-0.31007751937984496
+Sensor-Dropout CNN,no_ankle,Walking,Ascending Stairs,0.15503875968992248,0.7751937984496124,0.6201550387596899
+Sensor-Dropout CNN,no_ankle,Walking,Descending Stairs,45.73643410852713,1.0852713178294573,-44.651162790697676
+Sensor-Dropout CNN,no_ankle,Walking,Vacuum Cleaning,0.9302325581395349,0.46511627906976744,-0.46511627906976744
+Sensor-Dropout CNN,no_ankle,Walking,Ironing,0.0,0.15503875968992248,0.15503875968992248
+Sensor-Dropout CNN,no_ankle,Walking,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Running,Lying,1.0050251256281406,1.0050251256281406,0.0
+Sensor-Dropout CNN,no_ankle,Running,Sitting,3.5175879396984926,3.015075376884422,-0.5025125628140704
+Sensor-Dropout CNN,no_ankle,Running,Standing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Running,Walking,3.5175879396984926,5.527638190954774,2.0100502512562817
+Sensor-Dropout CNN,no_ankle,Running,Cycling,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Running,Nordic Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Running,Ascending Stairs,18.592964824120603,44.72361809045226,26.13065326633166
+Sensor-Dropout CNN,no_ankle,Running,Descending Stairs,59.2964824120603,31.65829145728643,-27.638190954773872
+Sensor-Dropout CNN,no_ankle,Running,Vacuum Cleaning,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Running,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Running,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Cycling,Lying,3.556485355648536,0.0,-3.556485355648536
+Sensor-Dropout CNN,no_ankle,Cycling,Sitting,1.882845188284519,0.8368200836820083,-1.0460251046025106
+Sensor-Dropout CNN,no_ankle,Cycling,Standing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Cycling,Walking,0.20920502092050208,0.0,-0.20920502092050208
+Sensor-Dropout CNN,no_ankle,Cycling,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Cycling,Nordic Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Cycling,Ascending Stairs,1.0460251046025104,0.0,-1.0460251046025104
+Sensor-Dropout CNN,no_ankle,Cycling,Descending Stairs,5.648535564853557,1.4644351464435146,-4.184100418410042
+Sensor-Dropout CNN,no_ankle,Cycling,Vacuum Cleaning,5.857740585774058,0.6276150627615062,-5.230125523012552
+Sensor-Dropout CNN,no_ankle,Cycling,Ironing,2.510460251046025,8.158995815899582,5.648535564853558
+Sensor-Dropout CNN,no_ankle,Cycling,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Nordic Walking,Lying,3.315881326352531,7.504363001745201,4.18848167539267
+Sensor-Dropout CNN,no_ankle,Nordic Walking,Sitting,4.886561954624781,39.9650959860384,35.07853403141362
+Sensor-Dropout CNN,no_ankle,Nordic Walking,Standing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Nordic Walking,Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Nordic Walking,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Nordic Walking,Cycling,0.0,1.5706806282722512,1.5706806282722512
+Sensor-Dropout CNN,no_ankle,Nordic Walking,Ascending Stairs,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Nordic Walking,Descending Stairs,42.059336823734725,0.0,-42.059336823734725
+Sensor-Dropout CNN,no_ankle,Nordic Walking,Vacuum Cleaning,0.34904013961605584,3.315881326352531,2.966841186736475
+Sensor-Dropout CNN,no_ankle,Nordic Walking,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Nordic Walking,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Ascending Stairs,Lying,2.7777777777777777,1.0416666666666665,-1.7361111111111112
+Sensor-Dropout CNN,no_ankle,Ascending Stairs,Sitting,1.3888888888888888,4.166666666666666,2.7777777777777777
+Sensor-Dropout CNN,no_ankle,Ascending Stairs,Standing,2.7777777777777777,6.597222222222222,3.8194444444444446
+Sensor-Dropout CNN,no_ankle,Ascending Stairs,Walking,4.166666666666666,2.083333333333333,-2.083333333333333
+Sensor-Dropout CNN,no_ankle,Ascending Stairs,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Ascending Stairs,Cycling,0.0,0.3472222222222222,0.3472222222222222
+Sensor-Dropout CNN,no_ankle,Ascending Stairs,Nordic Walking,0.0,2.083333333333333,2.083333333333333
+Sensor-Dropout CNN,no_ankle,Ascending Stairs,Descending Stairs,6.25,4.166666666666666,-2.0833333333333335
+Sensor-Dropout CNN,no_ankle,Ascending Stairs,Vacuum Cleaning,0.0,7.986111111111111,7.986111111111111
+Sensor-Dropout CNN,no_ankle,Ascending Stairs,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Ascending Stairs,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Descending Stairs,Lying,3.3816425120772946,1.4492753623188406,-1.9323671497584536
+Sensor-Dropout CNN,no_ankle,Descending Stairs,Sitting,1.4492753623188406,3.864734299516908,2.4154589371980673
+Sensor-Dropout CNN,no_ankle,Descending Stairs,Standing,5.314009661835748,11.11111111111111,5.797101449275361
+Sensor-Dropout CNN,no_ankle,Descending Stairs,Walking,0.4830917874396135,0.966183574879227,0.4830917874396135
+Sensor-Dropout CNN,no_ankle,Descending Stairs,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Descending Stairs,Cycling,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Descending Stairs,Nordic Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Descending Stairs,Ascending Stairs,8.212560386473431,4.3478260869565215,-3.8647342995169085
+Sensor-Dropout CNN,no_ankle,Descending Stairs,Vacuum Cleaning,0.4830917874396135,0.4830917874396135,0.0
+Sensor-Dropout CNN,no_ankle,Descending Stairs,Ironing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Descending Stairs,Rope Jumping,1.932367149758454,0.0,-1.932367149758454
+Sensor-Dropout CNN,no_ankle,Vacuum Cleaning,Lying,2.197802197802198,1.3186813186813187,-0.8791208791208793
+Sensor-Dropout CNN,no_ankle,Vacuum Cleaning,Sitting,4.835164835164836,3.9560439560439558,-0.8791208791208794
+Sensor-Dropout CNN,no_ankle,Vacuum Cleaning,Standing,1.098901098901099,1.098901098901099,0.0
+Sensor-Dropout CNN,no_ankle,Vacuum Cleaning,Walking,0.43956043956043955,0.8791208791208791,0.43956043956043955
+Sensor-Dropout CNN,no_ankle,Vacuum Cleaning,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Vacuum Cleaning,Cycling,3.296703296703297,15.824175824175823,12.527472527472527
+Sensor-Dropout CNN,no_ankle,Vacuum Cleaning,Nordic Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Vacuum Cleaning,Ascending Stairs,0.21978021978021978,0.6593406593406593,0.43956043956043955
+Sensor-Dropout CNN,no_ankle,Vacuum Cleaning,Descending Stairs,1.3186813186813187,0.0,-1.3186813186813187
+Sensor-Dropout CNN,no_ankle,Vacuum Cleaning,Ironing,0.0,0.8791208791208791,0.8791208791208791
+Sensor-Dropout CNN,no_ankle,Vacuum Cleaning,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Ironing,Lying,0.8143322475570033,0.16286644951140067,-0.6514657980456027
+Sensor-Dropout CNN,no_ankle,Ironing,Sitting,6.840390879478828,4.723127035830619,-2.1172638436482085
+Sensor-Dropout CNN,no_ankle,Ironing,Standing,1.6286644951140066,3.7459283387622153,2.1172638436482085
+Sensor-Dropout CNN,no_ankle,Ironing,Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Ironing,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Ironing,Cycling,1.9543973941368076,0.6514657980456027,-1.3029315960912051
+Sensor-Dropout CNN,no_ankle,Ironing,Nordic Walking,0.0,0.32573289902280134,0.32573289902280134
+Sensor-Dropout CNN,no_ankle,Ironing,Ascending Stairs,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Ironing,Descending Stairs,7.491856677524431,0.32573289902280134,-7.166123778501629
+Sensor-Dropout CNN,no_ankle,Ironing,Vacuum Cleaning,33.71335504885993,30.781758957654727,-2.9315960912052077
+Sensor-Dropout CNN,no_ankle,Ironing,Rope Jumping,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Rope Jumping,Lying,13.414634146341465,10.975609756097562,-2.4390243902439033
+Sensor-Dropout CNN,no_ankle,Rope Jumping,Sitting,4.878048780487805,9.75609756097561,4.878048780487805
+Sensor-Dropout CNN,no_ankle,Rope Jumping,Standing,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Rope Jumping,Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Rope Jumping,Running,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Rope Jumping,Cycling,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Rope Jumping,Nordic Walking,0.0,0.0,0.0
+Sensor-Dropout CNN,no_ankle,Rope Jumping,Ascending Stairs,1.2195121951219512,0.0,-1.2195121951219512
+Sensor-Dropout CNN,no_ankle,Rope Jumping,Descending Stairs,46.34146341463415,75.60975609756098,29.268292682926827
+Sensor-Dropout CNN,no_ankle,Rope Jumping,Vacuum Cleaning,0.0,1.2195121951219512,1.2195121951219512
+Sensor-Dropout CNN,no_ankle,Rope Jumping,Ironing,0.0,0.0,0.0

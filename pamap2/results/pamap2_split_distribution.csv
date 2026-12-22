@@ -1,0 +1,13 @@
+Activity,Train,Validation,Test
+Lying,946,467,495
+Sitting,994,486,344
+Standing,897,457,504
+Walking,1144,572,645
+Running,302,472,199
+Cycling,707,447,478
+Nordic Walking,771,526,573
+Ascending Stairs,592,270,288
+Descending Stairs,582,233,207
+Vacuum Cleaning,834,452,455
+Ironing,1045,699,614
+Rope Jumping,321,75,82
