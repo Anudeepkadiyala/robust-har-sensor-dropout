@@ -1,248 +1,407 @@
-
 # Movement Recognition When a Wearable Sensor Drops Out
 
-![Python](https://img.shields.io/badge/Python-ML-blue)
-![PyTorch](https://img.shields.io/badge/Framework-PyTorch-orange)
+![Language](https://img.shields.io/badge/Language-Python-blue)
+![Framework](https://img.shields.io/badge/Framework-PyTorch-orange)
 ![Dataset](https://img.shields.io/badge/Dataset-MHEALTH-green)
-![Status](https://img.shields.io/badge/Experiments-Completed-brightgreen)
+![Dataset](https://img.shields.io/badge/Dataset-PAMAP2-green)
+![Experiments](https://img.shields.io/badge/Experiments-Completed-brightgreen)
 
 ## Project Information
 
 | Field | Details |
 |---|---|
-| Project | 29 |
-| Team | Brothers |
-| Authors | Anudeep Kadiyala, Gayan Siddarama |
-| University | University of Europe for Applied Sciences |
+| Project Number | 29 |
+| Team | Team Brothers |
+| Authors | Anudeep Kadiyala and Gayan Siddarama |
 | Programme | MSc Robotics |
-| Module | Pattern Recognition |
-| Instructor | Prof. Raja Hashim Ali |
+| Course | Pattern Recognition |
+| University | University of Europe for Applied Sciences |
 
-## Abstract
+## Project Overview
 
-This project investigates the robustness of
-one-dimensional convolutional neural networks
-for human activity recognition when individual
-wearable sensor locations become unavailable.
+This project investigates the robustness of wearable-sensor-based
+Human Activity Recognition (HAR) when sensor measurements become
+unavailable.
 
-Ordinary CNN training is compared with
-sensor-dropout training using the MHEALTH
-dataset under controlled sensor-masking
-conditions.
+Two 1D Convolutional Neural Network (CNN) training strategies are
+compared:
 
-The sensor-dropout CNN achieved a mean masked
-macro F1-score of 88.58%, compared with 62.64%
-for the ordinary CNN, representing an
-improvement of 25.94 percentage points.
+- Ordinary training using complete sensor inputs.
+- Sensor-dropout training using randomly masked wearable sensor
+  locations.
+
+The trained models are evaluated under complete-sensor and
+single-location sensor-failure conditions to determine which
+activities become difficult to distinguish.
+
+The initial investigation used MHEALTH. The project was subsequently
+extended to PAMAP2, the suggested dataset in the project catalogue,
+to investigate the same research question under a different sensing
+configuration.
 
 ## Research Objectives
 
-- Develop a 1D CNN for human activity recognition.
-- Investigate robustness under wearable sensor failure.
-- Compare ordinary and sensor-dropout training.
-- Identify activity-specific sensor dependencies.
-- Analyse increased confusion between activities.
-- Investigate cross-subject transfer learning.
+1. Develop a baseline 1D CNN for movement recognition.
+2. Implement location-level sensor-dropout training.
+3. Simulate individual wearable sensor failures.
+4. Compare classification accuracy and macro F1-score.
+5. Identify sensor-specific activity confusion patterns.
+6. Investigate whether robustness improvements are consistent
+   across two wearable activity-recognition datasets.
 
-## Dataset
+## Datasets
 
-The MHEALTH dataset is obtained from the UCI
-Machine Learning Repository.
+| Characteristic | MHEALTH | PAMAP2 |
+|---|---:|---:|
+| Participants | 10 | 9 |
+| Selected activity classes | 12 | 12 |
+| Wearable locations | 3 | 3 |
+| Sampling frequency | 50 Hz | 100 Hz |
+| Selected input channels | 9 | 27 |
+| Window duration | 2 seconds | 2 seconds |
+| Window overlap | 50% | 50% |
+| Processed windows | 6,684 | 19,175 |
+| Training windows | 4,047 | 9,135 |
+| Validation windows | 1,310 | 5,156 |
+| Testing windows | 1,327 | 4,884 |
 
-[Official MHEALTH Dataset](https://archive.ics.uci.edu/dataset/319/mhealth+dataset)
+### MHEALTH
 
-### Experimental Configuration
+The MHEALTH experiment uses tri-axial accelerometer measurements
+from the chest, wrist and ankle.
 
-| Parameter | Value |
-|---|---|
-| Participants | 10 |
-| Activity classes | 12 |
-| Sensor locations | 3 |
-| Selected channels | 9 |
-| Sampling frequency | 50 Hz |
-| Window duration | 2 seconds |
-| Window overlap | 50% |
-| Training windows | 4,047 |
-| Validation windows | 1,310 |
-| Testing windows | 1,327 |
+Accelerometers were selected because acceleration is consistently
+available at all three locations.
 
-The selected sensor locations are:
+Official dataset:
+https://archive.ics.uci.edu/dataset/319/mhealth+dataset
 
-- Chest
-- Right wrist
-- Left ankle
+Dataset DOI:
+https://doi.org/10.24432/C5TW22
 
-Only tri-axial acceleration measurements are
-used in the primary experiment.
+### PAMAP2
+
+The PAMAP2 experiment uses accelerometer, gyroscope and
+magnetometer measurements from the chest, wrist and ankle.
+
+Nine motion channels are selected per sensor location,
+resulting in 27 input channels.
+
+The experiment focuses on the 12 standard protocol activities.
+
+Official dataset:
+https://archive.ics.uci.edu/dataset/231/pamap2+physical+activity+monitoring
+
+Dataset DOI:
+https://doi.org/10.24432/C5NW2H
 
 ## Methodology
 
+The experimental pipeline consists of:
+
 1. Dataset acquisition and verification.
 2. Exploratory data analysis.
-3. Subject-disjoint data splitting.
-4. Fixed-length time-series segmentation.
-5. Training-only channel normalization.
-6. Custom 1D CNN development.
-7. Ordinary CNN training.
-8. Sensor-dropout CNN training.
-9. Controlled sensor-location masking.
-10. Activity-specific error analysis.
-11. Cross-subject transfer learning.
+3. Motion-sensor channel selection.
+4. Subject-independent training, validation and testing splits.
+5. Missing-data handling where necessary.
+6. Sliding-window segmentation.
+7. Training-only normalization.
+8. Ordinary 1D CNN training.
+9. Sensor-dropout 1D CNN training.
+10. Controlled sensor-location masking.
+11. Classification evaluation and error analysis.
+
+The subject-independent splits prevent recordings from the same
+participant from appearing in multiple data partitions.
+
+Normalization statistics are calculated using training data only.
+
+Model checkpoint selection is performed using the average
+validation macro F1-score across all four sensor conditions.
 
 ## CNN Architecture
 
-The neural network consists of:
+Both primary experiments use the same general 1D CNN architecture:
 
-- Three 1D convolutional blocks.
-- Batch normalization.
-- ReLU activation.
-- Max pooling.
-- Global average pooling.
-- Feature dropout.
-- Fully connected classification layer.
+- Conv1D: 32 filters, kernel size 5
+- Batch normalization
+- ReLU activation
+- Max pooling
+- Conv1D: 64 filters, kernel size 5
+- Batch normalization
+- ReLU activation
+- Max pooling
+- Conv1D: 128 filters, kernel size 3
+- Batch normalization
+- ReLU activation
+- Global average pooling
+- Dropout
+- Fully connected classification layer
 
-Both primary CNN models use identical architectures.
+The input dimensions are adapted to each dataset:
+
+- MHEALTH: 9 channels x 100 time steps
+- PAMAP2: 27 channels x 200 time steps
+
+Within each dataset, both training approaches use identical
+network architectures.
 
 ## Training Configuration
 
-| Hyperparameter | Value |
+| Parameter | Value |
 |---|---|
+| Framework | PyTorch |
 | Optimizer | Adam |
+| Loss function | Cross-entropy |
 | Learning rate | 0.001 |
-| Batch size | 64 |
-| Training epochs | 20 |
 | Weight decay | 0.0001 |
+| Batch size | 64 |
+| Epochs | 20 |
+| Random seed | 42 |
 | Feature dropout | 0.3 |
 | Sensor-dropout probability | 0.5 |
-| Random seed | 42 |
-| Loss function | Cross-entropy |
+
+During sensor-dropout training, approximately half of the
+training windows retain all sensor measurements, while the
+remaining windows have one randomly selected sensor location
+masked.
+
+Masking replaces all selected measurements from that
+location with zeros in standardized feature space.
+
+## Sensor Availability Conditions
+
+Both trained models are evaluated under four conditions:
+
+| Condition | Wrist | Chest | Ankle |
+|---|---|---|---|
+| All sensors | Available | Available | Available |
+| No wrist | Masked | Available | Available |
+| No chest | Available | Masked | Available |
+| No ankle | Available | Available | Masked |
+
+## Evaluation Metrics
+
+- Accuracy
+- Precision
+- Recall
+- Macro F1-score
+- Classification reports
+- Confusion matrices
+- Sensor-specific performance degradation
+
+Macro F1-score is the primary robustness metric because it
+assigns equal importance to each activity class.
 
 ## Experimental Results
 
-### Test Macro F1-score (%)
+### Experiment 1: MHEALTH
 
-| Condition | Ordinary CNN | Sensor-Dropout CNN |
+Test macro F1-score:
+
+| Sensor condition | Ordinary CNN | Sensor-Dropout CNN |
 |---|---:|---:|
-| All sensors | 83.55 | 98.48 |
-| Chest masked | 70.46 | 95.27 |
-| Wrist masked | 59.08 | 79.11 |
-| Ankle masked | 58.38 | 91.36 |
-| Mean masked F1 | 62.64 | 88.58 |
+| All sensors | 83.55% | 98.48% |
+| No wrist | 59.08% | 79.11% |
+| No chest | 70.46% | 95.27% |
+| No ankle | 58.38% | 91.36% |
+| Mean masked F1 | 62.64% | 88.58% |
 
-Sensor-dropout training improved the mean
-missing-sensor macro F1-score by 25.94
-percentage points in the evaluated split.
+Sensor-dropout training improved the mean masked macro F1-score
+by 25.94 percentage points.
 
-### Model Comparison
+### Experiment 2: PAMAP2
 
-![Model Comparison](results/07_test_model_comparison.png)
+Test macro F1-score:
 
-### Sensor Degradation
+| Sensor condition | Ordinary CNN | Sensor-Dropout CNN |
+|---|---:|---:|
+| All sensors | 60.30% | 62.55% |
+| No wrist | 39.85% | 52.39% |
+| No chest | 38.24% | 44.29% |
+| No ankle | 48.93% | 63.16% |
+| Mean masked F1 | 42.34% | 53.28% |
 
-![Sensor Degradation](results/08_sensor_degradation.png)
+Sensor-dropout training improved the mean masked macro F1-score
+by 10.94 percentage points.
 
-### Activity-Specific Performance
+### Combined Results
 
-![Per-Class F1](results/10_per_class_f1_heatmaps.png)
+| Dataset | Ordinary CNN | Sensor-Dropout CNN | Improvement |
+|---|---:|---:|---:|
+| MHEALTH | 62.64% | 88.58% | +25.94 pp |
+| PAMAP2 | 42.34% | 53.28% | +10.94 pp |
 
-### Transfer Learning
+Values represent mean test macro F1 across the three
+single-location masking conditions.
 
-![Extended Model Comparison](results/11_extended_model_comparison.png)
+Both experiments support the hypothesis that sensor-dropout
+training improves average robustness to unavailable wearable
+sensor measurements under the tested conditions.
 
-## Key Findings
+Absolute scores should not be directly attributed to sensor
+modalities alone because the datasets, participants and activity
+definitions also differ.
 
-- Sensor-dropout training improved performance
-  under all four evaluated sensor conditions.
-- Ankle removal produced the greatest improvement
-  over ordinary training.
-- Wrist removal remained the most challenging
-  condition for the sensor-dropout model.
-- Cross-subject transfer learning demonstrated
-  mixed positive and negative transfer.
-- Sensor-dropout training improved robustness
-  without increasing model architecture size.
+## Sensor-Specific Error Analysis
+
+For PAMAP2, chest sensor removal produced the lowest
+overall macro F1-score for both models.
+
+Examples of increased activity confusion in the ordinary CNN:
+
+| Missing location | Actual activity | Incorrect prediction |
+|---|---|---|
+| Wrist | Sitting | Ascending stairs |
+| Chest | Lying | Descending stairs |
+| Ankle | Nordic walking | Vacuum cleaning |
+
+Although sensor-dropout training improves average robustness,
+individual activity confusions can still worsen.
+
+Complete classification reports and confusion matrices are
+included in the experimental results.
+
+## Supplementary Transfer Learning Experiment
+
+A within-dataset, cross-subject transfer-learning experiment
+was additionally conducted using MHEALTH.
+
+The CNN was pretrained on source participants and subsequently
+fine-tuned on target training participants.
+
+Performance was compared against a randomly initialized
+target-only model using the same held-out test participants.
+
+This experiment is supplementary to the primary comparison
+between ordinary and sensor-dropout training.
 
 ## Repository Structure
 
-    robust-har-sensor-dropout/
-    ├── docs/
-    ├── models/
-    ├── notebooks/
-    ├── results/
-    ├── requirements.txt
-    ├── CITATION.cff
-    └── README.md
+```text
+robust-har-sensor-dropout/
+├── mhealth/
+├── pamap2/
+├── .gitignore
+├── CITATION.cff
+├── README.md
+└── requirements.txt
+```
 
-## Reproducing the Experiment
+### Experiments
 
-### Recommended Environment
+- [MHEALTH implementation and results](mhealth/)
+- [PAMAP2 implementation and results](pamap2/)
 
-Kaggle Notebooks with Python and PyTorch.
+The experiment folders contain the Python notebooks,
+trained model weights, numerical results and visualizations.
 
-1. Download the original MHEALTH dataset.
-2. Create a Kaggle Notebook.
-3. Attach the extracted MHEALTH dataset.
-4. Open or import the provided Jupyter notebook.
-5. Run all notebook cells sequentially.
+## Installation
 
-The notebook automatically generates trained
-model checkpoints, evaluation metrics,
-classification reports and research figures.
+Clone the repository:
 
-### Local Dependencies
+```bash
+git clone https://github.com/Anudeepkadiyala/robust-har-sensor-dropout.git
 
-Install the required Python packages using:
+cd robust-har-sensor-dropout
+```
 
-    pip install -r requirements.txt
+Install the shared Python dependencies:
 
-Local execution requires adapting the
-Kaggle-specific input and output paths.
+```bash
+pip install -r requirements.txt
+```
 
-## Research Limitations
+The notebooks can be executed using Kaggle with internet
+access enabled.
 
-- Single subject-disjoint experimental split.
-- Single random seed.
-- Two independent test participants.
-- Correlation between overlapping windows.
-- Simulated rather than physical sensor failure.
-- Accelerometer-only primary experiment.
-- Within-dataset cross-subject transfer learning.
+Open the notebook for the desired dataset and execute the
+cells sequentially.
 
-The reported results describe this experimental
-configuration and do not establish universal
-or statistically significant superiority.
+For local execution, replace Kaggle-specific filesystem
+paths with appropriate local directories.
 
-## Future Work
+Original participant recordings are not distributed with
+this repository. The datasets are obtained from their
+official sources.
 
-- Repeated subject-disjoint evaluation.
-- Multiple random seed experiments.
-- Leave-one-subject-out validation.
-- Cross-dataset transfer learning.
-- Intermittent sensor failure simulation.
-- Robust multisensor robotic perception.
+## Reproducibility
 
-## Applications in Robotics
+The repository includes:
 
-The research investigates principles applicable to
-fault-tolerant robotic perception, multisensor
-fusion, human-robot interaction and wearable
-intelligence.
+- Python notebooks
+- Trained CNN model checkpoints
+- Normalization parameters
+- Training histories
+- Evaluation metrics
+- Confusion matrices
+- Experimental figures
+- Dependency information
+
+The experiments use fixed subject partitions and a fixed
+random seed.
+
+Numerical results may vary across different hardware and
+software environments.
+
+## Limitations
+
+- Experiments use a single fixed random seed and subject split.
+- The held-out test sets contain only two participants per dataset.
+- Overlapping windows are temporally correlated.
+- Sensor failures are simulated through zero masking.
+- Real-world hardware failures may behave differently.
+- Additional sensing modalities were not independently ablated.
+- Generalization to new participants remains challenging,
+  particularly in PAMAP2.
+- No physical robotic deployment was evaluated.
+
+## Robotics Relevance
+
+This research demonstrates concepts relevant to:
+
+- Human activity recognition
+- Human-robot interaction
+- Multimodal sensor processing
+- Robust machine learning
+- Fault-tolerant perception
+- Wearable computing
+
+The experiments provide an initial investigation into
+maintaining perception performance when sensor information
+becomes unavailable.
+
+## Dataset Acknowledgements
+
+MHEALTH Dataset. UCI Machine Learning Repository.
+https://doi.org/10.24432/C5TW22
+
+Reiss, A. (2012). PAMAP2 Physical Activity Monitoring.
+UCI Machine Learning Repository.
+https://doi.org/10.24432/C5NW2H
+
+Please refer to the original dataset documentation for the
+associated publications and attribution requirements.
+
+## Citation
+
+Citation metadata for this project is available in
+[CITATION.cff](CITATION.cff).
+
+## License
+
+Project code licensing is pending university confirmation.
+
+The original datasets remain subject to their respective
+dataset licenses and attribution requirements.
 
 ## Authors
+
+**Team Brothers**
 
 - Anudeep Kadiyala
 - Gayan Siddarama
 
-Team Brothers — MSc Robotics.
-
-## Citation
-
-Please refer to CITATION.cff for citation
-information.
-
-## Acknowledgements
-
-The authors acknowledge the University of Europe
-for Applied Sciences, Prof. Raja Hashim Ali
-and the creators of the MHEALTH dataset.
+MSc Robotics
+University of Europe for Applied Sciences
 
