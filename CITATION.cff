@@ -1,7 +1,6 @@
-
 cff-version: 1.2.0
 
-message: "If you use this research, please cite it using the following metadata."
+message: "If you use this research or software, please cite it using the following metadata."
 
 title: "Movement Recognition When a Wearable Sensor Drops Out"
 
@@ -16,13 +15,24 @@ authors:
     family-names: Siddarama
     affiliation: "University of Europe for Applied Sciences"
 
-version: 1.0.0
+version: "1.0.0"
+
+license: MIT
+
+repository-code: "https://github.com/Anudeepkadiyala/robust-har-sensor-dropout"
 
 abstract: >
-  A controlled human activity recognition experiment
-  comparing ordinary 1D CNN training and sensor-dropout
-  training under simulated wearable sensor failure
-  using the MHEALTH dataset.
+  A controlled study of wearable human activity recognition
+  comparing ordinary one-dimensional convolutional neural
+  network training with sensor-dropout training under
+  simulated sensor failure. The study uses MHEALTH as a
+  preliminary dataset and PAMAP2 as the primary dataset
+  specified in Project 29. Individual sensor locations are
+  systematically masked to evaluate model robustness,
+  classification performance, and activity-specific confusion.
+  The implementation includes sensor ablation, multimodal
+  sensor features, subject-independent evaluation, and
+  cross-subject transfer learning experiments.
 
 keywords:
   - Human Activity Recognition
@@ -35,3 +45,7 @@ keywords:
   - Wearable Sensors
   - Sensor Ablation
   - Fault Tolerance
+  - Sensor Fusion
+  - MHEALTH
+  - PAMAP2
+  - Time Series Classification
