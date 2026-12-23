@@ -390,10 +390,15 @@ Citation metadata for this project is available in
 
 ## License
 
-Project code licensing is pending university confirmation.
+## License
 
-The original datasets remain subject to their respective
-dataset licenses and attribution requirements.
+The original source code developed by Team Brothers
+is licensed under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
+
+The MHEALTH and PAMAP2 datasets remain subject to
+their respective original dataset licenses.
 
 ## Authors
 
