@@ -390,8 +390,6 @@ Citation metadata for this project is available in
 
 ## License
 
-## License
-
 The original source code developed by Team Brothers
 is licensed under the MIT License.
 
