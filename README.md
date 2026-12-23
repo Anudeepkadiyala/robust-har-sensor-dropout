@@ -1,5 +1,6 @@
 # Movement Recognition When a Wearable Sensor Drops Out
 
+[![DOI](https://zenodo.org/badge/github/1506998435.svg)](https://doi.org/10.5281/zenodo.25556597)
 ![Language](https://img.shields.io/badge/Language-Python-blue)
 ![Framework](https://img.shields.io/badge/Framework-PyTorch-orange)
 ![Dataset](https://img.shields.io/badge/Dataset-MHEALTH-green)
